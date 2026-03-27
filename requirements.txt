@@ -1,0 +1,38 @@
+# Core data processing
+pandas>=2.0.0
+polars>=0.20.0
+pyarrow>=10.0.0
+duckdb>=0.9.0
+
+# Database connections
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+redis>=4.5.0
+
+# API and web framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# Data validation and quality
+great-expectations>=0.17.0
+
+# Cloud and storage
+boto3>=1.28.0
+azure-storage-blob>=12.17.0
+google-cloud-bigquery>=3.11.0
+
+# Streaming and messaging
+kafka-python>=2.0.0
+
+# Workflow orchestration
+apache-airflow>=2.7.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+click>=8.1.0
+
+# Date and time
+python-dateutil>=2.8.0
+pytz>=2023.3
